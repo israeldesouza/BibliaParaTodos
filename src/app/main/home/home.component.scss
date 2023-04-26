@@ -3,6 +3,7 @@
 .book {
 	display: flex;
 	justify-content: center;
+	padding-bottom: 2rem;
 
 	&.dark {
 		color: $light-mode-color;
@@ -20,7 +21,7 @@
 		}
 
 		.verse {
-			padding: 0.1rem 3rem 0.1rem 0.5rem;
+			padding: 0.2rem 3rem 0.2rem 0.5rem;
 
 			span {
 				background-color: rgb(0 0 0 / 15%);
