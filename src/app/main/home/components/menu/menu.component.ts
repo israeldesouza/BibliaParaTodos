@@ -142,4 +142,60 @@ export class MenuComponent implements OnInit, OnDestroy {
 				.includes(this._searchText.toLocaleUpperCase())
 		);
 	}
+
+	public nextChapter() {
+		const chapters: number =
+			this.menuBiblia.find((b) => b.livro === this.livroSelected.livro)?.chapter
+				.length! - 1;
+
+		const indexBook: number = this.menuBiblia.findIndex(
+			(b) => b.livro === this.livroSelected.livro
+		);
+
+		if (this.livroSelected.chapter! === chapters) {
+			this.livroSelected.chapter = 0;
+			this.livroSelected.livro =
+				this.menuBiblia[indexBook + 1]?.livro || 'Gênesis';
+
+			this.onSelectedLivro.next(this.livroSelected);
+
+			return;
+		}
+
+		if (this.livroSelected.chapter! < chapters) {
+			this.livroSelected.chapter!++;
+
+			this.onSelectedLivro.next(this.livroSelected);
+		}
+	}
+
+	public backChapter() {
+		const chapters: number =
+			this.menuBiblia.find((b) => b.livro === this.livroSelected.livro)?.chapter
+				.length! - 1;
+
+		const indexBook: number = this.menuBiblia.findIndex(
+			(b) => b.livro === this.livroSelected.livro
+		);
+
+		if (
+			this.livroSelected.chapter! === 0 &&
+			this.menuBiblia[indexBook - 1]?.livro
+		) {
+			this.livroSelected.chapter =
+				this.menuBiblia[indexBook - 1]?.chapter.length - 1;
+			this.livroSelected.livro =
+				this.menuBiblia[indexBook - 1]?.livro || 'Gênesis';
+
+			this.onSelectedLivro.next(this.livroSelected);
+
+			return;
+		}
+
+		if (this.livroSelected.chapter! > 0) {
+			this.livroSelected.chapter!--;
+
+			this.onSelectedLivro.next(this.livroSelected);
+		}
+	}
 }

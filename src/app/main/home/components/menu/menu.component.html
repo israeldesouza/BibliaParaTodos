@@ -101,3 +101,28 @@
 
 <div class="btn plus {{ theme }}" (click)="plusSize()">A+</div>
 <div class="btn anyLess {{ theme }}" (click)="anyLessSize()">a-</div>
+
+<div class="btn next {{ theme }}" (click)="nextChapter()">
+	<img
+		*ngIf="theme === 'ligth'"
+		src="../../../../../assets/img/arrow-bend-up-right-black.png"
+		alt="next-icon"
+	/>
+	<img
+		*ngIf="theme === 'dark'"
+		src="../../../../../assets/img/arrow-bend-up-right-ligth.png"
+		alt="next-icon"
+	/>
+</div>
+<div class="btn back {{ theme }}" (click)="backChapter()">
+	<img
+		*ngIf="theme === 'ligth'"
+		src="../../../../../assets/img/arrow-bend-up-left-black.png"
+		alt="back-icon"
+	/>
+	<img
+		*ngIf="theme === 'dark'"
+		src="../../../../../assets/img/arrow-bend-up-left-ligth.png"
+		alt="back-icon"
+	/>
+</div>

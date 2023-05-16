@@ -177,6 +177,14 @@ $menu-size: 100%;
 		border-radius: 4px;
 	}
 
+	&.next {
+		top: 21.5rem;
+	}
+
+	&.back {
+		bottom: 13.5rem;
+	}
+
 	&.dark {
 		color: $light-mode-color;
 	}
