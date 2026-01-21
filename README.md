@@ -1,4 +1,4 @@
-# BibliaDeTodos https://israeldesouza.github.io/bibliaParaTodos/
+# BibliaDeTodos https://everyonesbible.web.app
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.3.
 
