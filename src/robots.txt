@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abibliadetodos.web.app/sitemap.xml

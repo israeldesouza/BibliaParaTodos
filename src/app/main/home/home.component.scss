@@ -1,33 +1,34 @@
-@import '../../../scss/colors.scss';
+@import "../../../scss/colors.scss";
 
 .book {
-	display: flex;
-	justify-content: center;
-	padding-bottom: 2rem;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 2rem;
 
-	&.dark {
-		color: $light-mode-color;
-	}
+  &.dark {
+    color: $light-mode-color;
+  }
 
-	div {
-		margin-top: 1rem;
-		.book-name {
-			text-align: center;
+  div {
+    margin-top: 1rem;
+    .book-name {
+      margin: 1rem 0;
+      text-align: center;
 
-			.name {
-				margin-top: 1rem;
-				font-size: 2.5rem;
-			}
-		}
+      .name {
+        margin-top: 1rem;
+        font-size: 2.5rem;
+      }
+    }
 
-		.verse {
-			padding: 0.2rem 3rem 0.2rem 0.5rem;
+    .verse {
+      padding: 0.2rem 3rem 0.2rem 0.5rem;
 
-			span {
-				background-color: rgb(0 0 0 / 15%);
-				border-radius: 4px;
-				padding: 2px 5px;
-			}
-		}
-	}
+      span {
+        background-color: rgb(0 0 0 / 15%);
+        border-radius: 4px;
+        padding: 2px 5px;
+      }
+    }
+  }
 }
